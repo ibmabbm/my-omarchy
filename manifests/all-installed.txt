@@ -708,6 +708,7 @@ rav1e
 re2
 readline
 ripgrep
+rsync
 rtkit
 rubberband
 ruby
