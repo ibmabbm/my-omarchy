@@ -1,0 +1,21 @@
+# Never commit secrets / identity / keys
+dotfiles/home/.ssh/
+dotfiles/home/.gnupg/
+dotfiles/home/.aws/
+dotfiles/home/.kube/
+dotfiles/home/.pki/
+dotfiles/home/.password-store/
+dotfiles/home/.config/gh/
+dotfiles/home/.config/gcloud/
+
+# Big / noisy app state we don't want
+dotfiles/home/.cache/
+dotfiles/home/.local/share/Trash/
+dotfiles/home/.config/google-chrome/
+dotfiles/home/.config/chromium/
+dotfiles/home/.config/BraveSoftware/
+dotfiles/home/.config/discord/
+dotfiles/home/.config/Slack/
+dotfiles/home/.config/spotify/
+dotfiles/home/.config/Steam/
+dotfiles/home/.config/Code/
