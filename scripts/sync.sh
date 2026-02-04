@@ -17,7 +17,7 @@ echo "==> Capturing configs into dotfiles/..."
 DEST="$REPO_DIR/dotfiles/home/.config"
 mkdir -p "$DEST"
 
-rsync -a --delete --mkpath "$HOME/.config/hypr/"      "$DEST/hypr/"
+rsync -a --delete --mkpath --exclude "shaders/" "$HOME/.config/hypr/"      "$DEST/hypr/"
 rsync -a --delete --mkpath "$HOME/.config/alacritty/" "$DEST/alacritty/"
 rsync -a --delete --mkpath "$HOME/.config/ghostty/"   "$DEST/ghostty/"
 rsync -a --delete --mkpath "$HOME/.config/kitty/"     "$DEST/kitty/"
@@ -52,7 +52,7 @@ echo
 echo "==> Git summary:"
 git status -sb
 echo
-git diff --stat || true
+git diff --stat -- . ":(exclude)dotfiles/home/.config/hypr/shaders" || true
 
 echo
 echo "Sync complete."
