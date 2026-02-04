@@ -19,14 +19,6 @@ dotfiles/home/.config/Slack/
 dotfiles/home/.config/spotify/
 dotfiles/home/.config/Steam/
 dotfiles/home/.config/Code/
-
-# More noisy/runtime state (avoid committing)
-dotfiles/home/.config/Notesnook/Cache/
-dotfiles/home/.config/mozilla/
-dotfiles/home/.config/fcitx/dbus/
-dotfiles/home/.config/ibus/bus/
-dotfiles/home/.config/dconf/
-
 # More noisy/runtime state (avoid committing)
 dotfiles/home/.config/Notesnook/Cache/
 dotfiles/home/.config/mozilla/
