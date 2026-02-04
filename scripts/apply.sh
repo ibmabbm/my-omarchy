@@ -43,10 +43,8 @@ if [[ -d "$DOT/.config" ]]; then
 
   # Backup any files that would be overwritten
   # (dry-run itemize, extract changed/created file paths)
-  mapfile -t CHANGED < <(rsync -ani --delete "$DOT/.config/" "$HOME/.config/" \
-    | awk '/^>f|^cL|^\*deleting/ {print $NF}' || true)
-
-  if (( ${#CHANGED[@]} )); then
+  mapfile -t CHANGED < <(rsync -ani "$DOT/.config/" "$HOME/.config/" \
+    | awk '/^>f|^cL/ {print $NF}' || true); then
     echo "==> Backing up affected paths..."
     for p in "${CHANGED[@]}"; do
       # Skip deletions (we are not deleting in the actual sync below)
