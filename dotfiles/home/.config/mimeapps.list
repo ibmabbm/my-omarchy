@@ -1,4 +1,3 @@
-
 [Default Applications]
 text/plain=nvim.desktop
 text/english=nvim.desktop
@@ -46,3 +45,7 @@ video/x-theora+ogg=mpv.desktop
 application/ogg=mpv.desktop
 x-scheme-handler/mailto=HEY.desktop
 x-scheme-handler/aether=aether-protocol-handler.desktop
+application/schema+json=nvim.desktop
+
+[Added Associations]
+application/schema+json=nvim.desktop;
