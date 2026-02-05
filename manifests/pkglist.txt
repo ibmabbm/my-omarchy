@@ -59,6 +59,7 @@ imagemagick
 impala
 imv
 inetutils
+intel-gpu-tools
 intel-ucode
 inxi
 iwd

@@ -237,6 +237,7 @@ imv
 inetutils
 iniparser
 inotify-tools
+intel-gpu-tools
 intel-ucode
 inxi
 iproute2
@@ -446,6 +447,7 @@ libpng
 libportal
 libportal-gtk4
 libppd
+libprocps
 libproxy
 libpsl
 libpulse
@@ -633,6 +635,7 @@ parted
 patch
 pciutils
 pcre2
+peg
 perl
 perl-error
 perl-mailtools
@@ -841,6 +844,7 @@ xorg-setxkbmap
 xorg-xauth
 xorg-xkbcomp
 xorg-xprop
+xorg-xrandr
 xorg-xwayland
 xorgproto
 xournalpp
